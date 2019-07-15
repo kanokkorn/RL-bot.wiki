@@ -1,0 +1,1 @@
+Reinforcement learning robot is a robot that uses deep reinforcement learning combine with a sensor like Lidar, RGB-D camera, Ultrasonic to help the robot navigate through the construction site that might be dangerous for human.
