@@ -1,4 +1,3 @@
-# Robot hardware
 This page will show you components of robot and how to make a robot
 First, make sure you have a right components
 
